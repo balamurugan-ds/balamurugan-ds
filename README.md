@@ -21,6 +21,7 @@
 - 🥛 Milk Quality Prediction Using ANN
 - 🩺 Diabetes Prediction Using ANN
 - 🛒 Smart Retail Store Management System
+- 🚗Bike-car-image-classification-CNN
 
 ## Connect
 📍 Tamil Nadu, India
