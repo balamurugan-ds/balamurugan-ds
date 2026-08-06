@@ -1,4 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Bala Murugan
+
+🎓 Computer Science Graduate
+
+📊 Aspiring Data Scientist
+
+🤖 Passionate about Data Science, Machine Learning and Deep Learning
+
+## Skills
+- Python
+- Data Science
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- Streamlit
+- Scikit-learn
+- SQL
+- Git & GitHub
+
+## Projects
+- 🥛 Milk Quality Prediction Using ANN
+- 🩺 Diabetes Prediction Using ANN
+- 🛒 Smart Retail Store Management System
+
+## Connect
+📍 Tamil Nadu, India
 
 <!--
 **balamurugan-ds/balamurugan-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
