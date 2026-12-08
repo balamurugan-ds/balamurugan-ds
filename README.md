@@ -1,4 +1,4 @@
-👋 Hi, I'm Bala Murugan
+👋 Hi, I'm Balamurugan
 
 🎓 Computer Science Engineering Graduate
 📊 Data Scientist
