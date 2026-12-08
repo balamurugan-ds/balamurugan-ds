@@ -1,7 +1,7 @@
 👋 Hi, I'm Bala Murugan
 
 🎓 Computer Science Engineering Graduate
-📊 Aspiring Data Scientist
+📊 Data Scientist
 🤖 Passionate about Data Science, Machine Learning, Deep Learning, and building AI-powered solutions to solve real-world problems.
 
 ---
